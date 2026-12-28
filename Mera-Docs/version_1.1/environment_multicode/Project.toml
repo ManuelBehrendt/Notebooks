@@ -1,0 +1,8 @@
+[deps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+IJulia = "7073ff75-c697-5162-941a-fcdaad2a7d2a"
+Mera = "02f895e8-fdb1-4346-8fe6-c721699f5126"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+
+[sources]
+Mera = {rev = "083e26887654f9d2b2f801e2c475e5cb31411397", url = "https://github.com/ManuelBehrendt/Mera.jl"}

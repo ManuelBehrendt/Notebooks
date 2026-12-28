@@ -210,4 +210,11 @@ output_*/
 !gallery/**/Project.toml
 !gallery/**/Manifest.toml
 
+# So are the packages the notebooks of this folder ran with. The lists beside the notebooks are the ones
+# in use here and name folders of this computer; environment/ holds the same versions without them.
+!environment/Project.toml
+!environment/Manifest.toml
+!environment_multicode/Project.toml
+!environment_multicode/Manifest.toml
+
 # Notebooks and folders kept on this machine only are listed in .git/info/exclude.

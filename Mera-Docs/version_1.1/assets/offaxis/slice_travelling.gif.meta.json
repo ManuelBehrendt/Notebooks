@@ -1,0 +1,94 @@
+{
+    "schema": "mera-sidecar/1",
+    "created_utc": "2026-12-28T08:11:44.860",
+    "file": {
+        "name": "slice_travelling.gif",
+        "bytes": 2754726,
+        "sha256": "f1f5d8c0f27703fa144ae4048840ea6659aabf4d95c60b48c69e0cb7fa88d740"
+    },
+    "result": {
+        "kind": "figure",
+        "format": "gif",
+        "made_from": {
+            "type": "HydroDataType",
+            "rows": 51500562
+        }
+    },
+    "source": {
+        "complete": true,
+        "summary": "Mera v1.13.0 | L12_SN5_CD_only/output_00390 | 580.05 Myr | L=48.0 ndim=3 lmin=6 lmax=12 | ScalesType003",
+        "simulation_path": ".../heikou/L12_SN5_CD_only",
+        "output": 390,
+        "simcode": "RAMSES",
+        "cosmological": false,
+        "time_myr": 580.0463597695696,
+        "redshift": null,
+        "aexp": 1,
+        "boxlen": 48,
+        "ndim": 3,
+        "levelmin": 6,
+        "levelmax": 12,
+        "scale_type": "ScalesType003",
+        "output_written": "2024-05-02T16:19:51.386",
+        "code_length_kpc": 1.0000000000006481
+    },
+    "input_files": null,
+    "analysis": {
+        "environment": {
+            "path": ".../version_1.1/environment",
+            "project_sha256": "3bceb9348867f3b1b5fccaed03cca458153dce8d63df7965546a3d321441b39b",
+            "manifest": "Manifest.toml",
+            "manifest_sha256": "c9abdb8034ea74d5f458a934bebaef17262bba50b5bc2fb5dfe2e283d20b9a99",
+            "packages": {
+                "ArrayInterface": "7.28.1",
+                "BenchmarkTools": "1.8.0",
+                "CSVFiles": "1.0.2",
+                "CairoMakie": "0.15.13",
+                "CodecZlib": "0.7.8",
+                "ColorSchemes": "3.31.0",
+                "Conda": "1.10.3",
+                "DataFrames": "1.8.2",
+                "DelimitedFiles": "1.9.1",
+                "FITSIO": "0.17.5",
+                "FileIO": "1.20.0",
+                "FortranFiles": "0.6.2",
+                "GZip": "0.7.1",
+                "HDF5": "0.17.3",
+                "JLD": "0.13.5",
+                "MAT": "0.12.1",
+                "Mera": "1.13.0",
+                "NPZ": "0.4.3",
+                "PyCall": "1.96.4",
+                "PyPlot": "2.11.6",
+                "Revise": "3.16.2",
+                "Serialization": "1.11.0",
+                "StructArrays": "0.4.2",
+                "TimerOutputs": "0.5.29"
+            }
+        },
+        "script": null
+    },
+    "environment": {
+        "julia_version": "1.13.5",
+        "mera_version": "1.13.0",
+        "mera_build": "1.13.0",
+        "mera_install": {
+            "version": "1.13.0",
+            "source": "registry",
+            "registered": true,
+            "branch": null,
+            "commit": null,
+            "dirty": null,
+            "url": null,
+            "rev": null,
+            "tree_hash": "0f04ed757c6b5fe6a9317e755891da8f7c14e981"
+        },
+        "os": "Darwin",
+        "machine": "arm64-apple-darwin27.2.0",
+        "cpu_model": "Apple M2 Pro",
+        "cpu_threads": 12,
+        "julia_threads": 4,
+        "blas_threads": 1
+    },
+    "note": "gas density in a travelling slice"
+}

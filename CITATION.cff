@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: >-
+  If you use a notebook or a picture from here in your work, please cite it as below, together with
+  Mera.jl (https://doi.org/10.5281/zenodo.3675254).
+title: "Notebooks for Mera.jl: tutorials and worked examples for astrophysical simulations"
+abstract: >-
+  Jupyter notebooks for Mera.jl, a Julia package for analysing astrophysical simulations. They are
+  the source of its documentation: each generated page comes from the notebook of the same name,
+  stored with its results. They lead from the first look at a simulation to maps from any angle,
+  profiles, phase diagrams, radiative transfer, star formation and clumps. A gallery holds complete
+  workflows, each with the packages it ran with and a record of the data that its figures show.
+type: software
+authors:
+  - family-names: Behrendt
+    given-names: Manuel
+    orcid: "https://orcid.org/0000-0002-8759-941X"
+date-released: "2026-12-28"   # the last run of the notebooks
+license-url: "https://github.com/ManuelBehrendt/Notebooks/blob/master/LICENSE"   # code MIT, texts and pictures CC-BY-4.0
+repository-code: "https://github.com/ManuelBehrendt/Notebooks"
+keywords:
+  - Julia
+  - Jupyter
+  - tutorial
+  - astrophysics
+  - simulations
+  - adaptive mesh refinement
+  - RAMSES
+  - data analysis
+  - visualization
+  - reproducibility
+references:
+  - type: software
+    title: "Mera.jl: Analysis of astrophysical simulations in Julia"
+    authors:
+      - family-names: Behrendt
+        given-names: Manuel
+        orcid: "https://orcid.org/0000-0002-8759-941X"
+    doi: 10.5281/zenodo.3675254
+    license: MIT
+    repository-code: "https://github.com/ManuelBehrendt/Mera.jl"

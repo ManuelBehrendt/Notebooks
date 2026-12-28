@@ -22,6 +22,14 @@ reproducibility, covering hydro, particles, gravity, clumps, sinks and RT data.
 To run one against your own simulation, change the path and the output number at the top. To run it
 against data you can download, use Mera's `download_testdata()`.
 
+The packages they ran with are listed in
+[`environment/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/environment)
+(Julia 1.13.5, Mera 1.13.0). To use exactly these versions, start a notebook with
+`using Pkg; Pkg.activate("environment"); Pkg.instantiate()`. The notebooks 40 to 47 read the output of
+other codes with the `multicode` branch of Mera, and
+[`environment_multicode/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/environment_multicode)
+lists their packages.
+
 Inside that folder:
 
 | | |
@@ -29,6 +37,17 @@ Inside that folder:
 | [`gallery/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/gallery) | complete workflows, each in its own numbered folder with the environment it ran in, so a result can be reproduced rather than just described. Contributions welcome: see the folder's README and `TEMPLATE/`. |
 | [`examples/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/examples) | exporting and importing data, and loading from existing outputs |
 | [`paraview/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/paraview) | taking Mera output into ParaView for 3D rendering |
+
+## License and citation
+
+The code is under the MIT license, like Mera itself. The texts, figures and movies are under
+[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/): anyone may reuse them, with credit. The talks
+below are not covered. The details are in
+[`LICENSE`](https://github.com/ManuelBehrendt/Notebooks/blob/master/LICENSE).
+
+If you use a notebook or a picture in your work, please cite it: GitHub shows the entry under "Cite this
+repository", from [`CITATION.cff`](https://github.com/ManuelBehrendt/Notebooks/blob/master/CITATION.cff).
+Please cite [Mera.jl](https://doi.org/10.5281/zenodo.3675254) as well.
 
 ## Talks and hands-on sessions
 
