@@ -42,6 +42,9 @@ def build_rules(folders):
         (re.escape(os.path.join(HERE, "tmp")) + "/", "/tmp/"),
         (r"/var/folders/[^/\s\"']+/[^/\s\"']+/T/", "/tmp/"),
         (r"(?<![\w/.~-])tmp/jl_", "/tmp/jl_"),
+        # the released Mera, installed as a package: links lead to GitHub
+        ("file://" + re.escape(HOME) + r"/\.julia/packages/Mera/\w+/", "https://github.com/ManuelBehrendt/Mera.jl/blob/master/"),
+        (re.escape(HOME) + r"(?=/\.julia/)", "~"),
         # a Mera checkout, also a worktree of it, is shown as ~/code-github/Mera.jl
         ("(?:" + re.escape(HOME) + r"|~)/[\w.-]+/Mera\.jl(?:-docs|/\.[\w-]+/worktrees/[\w.-]+)?(?=/)",
          "~/code-github/Mera.jl"),

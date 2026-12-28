@@ -3,6 +3,8 @@
 **/*.jl
 Manifest.toml
 **/Manifest.toml
+Manifest-v*.toml
+**/Manifest-v*.toml
 Project.toml
 **/Project.toml
 
