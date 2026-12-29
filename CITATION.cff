@@ -14,7 +14,7 @@ authors:
   - family-names: Behrendt
     given-names: Manuel
     orcid: "https://orcid.org/0000-0002-8759-941X"
-date-released: "2026-12-28"   # the last run of the notebooks
+date-released: "2026-12-29"   # the last run of the notebooks
 license-url: "https://github.com/ManuelBehrendt/Notebooks/blob/master/LICENSE"   # code MIT, texts and pictures CC-BY-4.0
 repository-code: "https://github.com/ManuelBehrendt/Notebooks"
 keywords:

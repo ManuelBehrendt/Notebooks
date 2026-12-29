@@ -22,13 +22,17 @@ reproducibility, covering hydro, particles, gravity, clumps, sinks and RT data.
 To run one against your own simulation, change the path and the output number at the top. To run it
 against data you can download, use Mera's `download_testdata()`.
 
-The packages they ran with are listed in
+The packages to run them with are listed in
 [`environment/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/environment)
-(Julia 1.13.5, Mera 1.13.0). To use exactly these versions, start a notebook with
+(Julia 1.13.5, Mera 1.14.0). To use exactly these versions, start a notebook with
 `using Pkg; Pkg.activate("environment"); Pkg.instantiate()`. The notebooks 40 to 47 read the output of
 other codes with the `multicode` branch of Mera, and
 [`environment_multicode/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/environment_multicode)
-lists their packages.
+lists their packages. All notebooks ran with these lists without errors.
+
+Each notebook names the version of Mera that made its stored outputs: 1.14.0 for `03_hydro_Get_Subregions` and
+`03_gravity_Get_Subregions`, 1.13.0 for all others. The package list of 1.13.0 is kept in the history:
+[`environment/` of 28 December 2026](https://github.com/ManuelBehrendt/Notebooks/tree/63929f8350667b4c5bceadf7d86e56e70d400b16/Mera-Docs/version_1.1/environment).
 
 Inside that folder:
 
