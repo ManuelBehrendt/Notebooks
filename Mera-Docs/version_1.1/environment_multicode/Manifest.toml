@@ -2,7 +2,7 @@
 
 julia_version = "1.13.5"
 manifest_format = "2.1"
-project_hash = "8356bb7a3cf2eccb48137fb10dc1281162ca61e1"
+project_hash = "afc2f8da750aa84cc96562e8c392fe29ddda74ba"
 
 [[deps.AbstractFFTs]]
 deps = ["LinearAlgebra"]
@@ -1307,11 +1307,11 @@ version = "0.6.9"
 
 [[deps.Mera]]
 deps = ["CodecBzip2", "CodecLz4", "CodecZlib", "ColorSchemes", "Colors", "DataStructures", "Dates", "Downloads", "FileIO", "FortranFiles", "HDF5", "ImageIO", "ImageMagick", "ImageTransformations", "InvertedIndices", "JLD2", "JLD2Lz4", "JSON3", "LinearAlgebra", "Mmap", "NearestNeighbors", "Pkg", "PrecompileTools", "Printf", "ProgressMeter", "Random", "SHA", "Statistics", "StatsBase", "StructArrays", "TOML", "Tables", "Tar", "TranscodingStreams", "WAV", "WriteVTK"]
-git-tree-sha1 = "0d2d650a6029e6de95034f8c2339becc2db798de"
-repo-rev = "d360283b9c22cda4fa4ce7e89f2dd79458b0959d"
+git-tree-sha1 = "48d791f0a47c5661ac7396083c7c7835073b5833"
+repo-rev = "8ed867278be72027b44c5497855ead63a1726f2d"
 repo-url = "https://github.com/ManuelBehrendt/Mera.jl"
 uuid = "02f895e8-fdb1-4346-8fe6-c721699f5126"
-version = "1.14.0+multicode"
+version = "1.15.0+multicode"
 
     [deps.Mera.extensions]
     MeraFITSIOExt = "FITSIO"
