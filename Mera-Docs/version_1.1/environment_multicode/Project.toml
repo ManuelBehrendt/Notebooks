@@ -5,4 +5,4 @@ Mera = "02f895e8-fdb1-4346-8fe6-c721699f5126"
 StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
 
 [sources]
-Mera = {rev = "8ed867278be72027b44c5497855ead63a1726f2d", url = "https://github.com/ManuelBehrendt/Mera.jl"}
+Mera = {rev = "7f741251150bc1eb34aad4c20d8ebb314d00a35f", url = "https://github.com/ManuelBehrendt/Mera.jl"}
