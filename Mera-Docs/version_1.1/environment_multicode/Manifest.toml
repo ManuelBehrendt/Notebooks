@@ -1307,11 +1307,11 @@ version = "0.6.9"
 
 [[deps.Mera]]
 deps = ["CodecBzip2", "CodecLz4", "CodecZlib", "ColorSchemes", "Colors", "DataStructures", "Dates", "Downloads", "FileIO", "FortranFiles", "HDF5", "ImageIO", "ImageMagick", "ImageTransformations", "InvertedIndices", "JLD2", "JLD2Lz4", "JSON3", "LinearAlgebra", "Mmap", "NearestNeighbors", "Pkg", "PrecompileTools", "Printf", "ProgressMeter", "Random", "SHA", "Statistics", "StatsBase", "StructArrays", "TOML", "Tables", "Tar", "TranscodingStreams", "WAV", "WriteVTK"]
-git-tree-sha1 = "ca584e52276241c2db9c550cbe63de0a3fadc312"
-repo-rev = "7f741251150bc1eb34aad4c20d8ebb314d00a35f"
+git-tree-sha1 = "66358f506414e36c8390993abaa5d523a86bf293"
+repo-rev = "e96f83e894daa992e862a7ebb8d2061945ec1509"
 repo-url = "https://github.com/ManuelBehrendt/Mera.jl"
 uuid = "02f895e8-fdb1-4346-8fe6-c721699f5126"
-version = "1.16.0+multicode"
+version = "1.17.0+multicode"
 
     [deps.Mera.extensions]
     MeraFITSIOExt = "FITSIO"

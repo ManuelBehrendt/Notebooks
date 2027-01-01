@@ -1550,10 +1550,10 @@ version = "3.2.1"
 
 [[deps.Mera]]
 deps = ["CodecBzip2", "CodecLz4", "CodecZlib", "ColorSchemes", "Colors", "DataStructures", "Dates", "Downloads", "FileIO", "FortranFiles", "HDF5", "ImageIO", "ImageMagick", "ImageTransformations", "InvertedIndices", "JLD2", "JLD2Lz4", "JSON3", "LinearAlgebra", "Mmap", "NearestNeighbors", "Pkg", "PrecompileTools", "Printf", "ProgressMeter", "Random", "SHA", "Statistics", "StatsBase", "StructArrays", "TOML", "Tables", "Tar", "TranscodingStreams", "WAV", "WriteVTK"]
-git-tree-sha1 = "5e812e1d9c9652bd2ea5ee16b39483c74b3c43f8"
+git-tree-sha1 = "b5a5fc6750d108357f6eaa9cc9ed06f37a2d2143"
 registries = "General"
 uuid = "02f895e8-fdb1-4346-8fe6-c721699f5126"
-version = "1.16.0"
+version = "1.17.0"
 weakdeps = ["FITSIO", "HTTP", "ImageMagick_jll", "Makie"]
 
     [deps.Mera.extensions]

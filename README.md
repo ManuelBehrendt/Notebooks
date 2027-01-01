@@ -24,17 +24,18 @@ against data you can download, use Mera's `download_testdata()`.
 
 The packages to run them with are listed in
 [`environment/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/environment)
-(Julia 1.13.5, Mera 1.16.0). To use exactly these versions, start a notebook with
+(Julia 1.13.5, Mera 1.17.0). To use exactly these versions, start a notebook with
 `using Pkg; Pkg.activate("environment"); Pkg.instantiate()`. The notebooks 40 to 47 read the output of
 other codes with the `multicode` branch of Mera, and
 [`environment_multicode/`](https://github.com/ManuelBehrendt/Notebooks/tree/master/Mera-Docs/version_1.1/environment_multicode)
-lists their packages. All notebooks ran with these lists without errors, except `06_offaxis_Projection`: it needs up to
-40 GB of memory and last ran with Mera 1.15.0.
+lists their packages. All notebooks ran with these lists without errors, `06_offaxis_Projection` and `switching_to_mera`
+with one thread only: these two need about 40 GB of memory.
 
 Each notebook names the version of Mera that made its stored outputs: 1.16.0 for `derived_fields`,
 `15_multi_Profiles_Phase` and `julia_for_simulation_analysis`, 1.15.0 for `07_multi_Mera_Files`, 1.14.0 for
 `03_hydro_Get_Subregions` and `03_gravity_Get_Subregions`, 1.13.0 for all others. The older package lists are kept in
 the history: `environment/` for
+[1.16.0](https://github.com/ManuelBehrendt/Notebooks/tree/343c29bc94ec5d2762dcfcea5a20161a7954df09/Mera-Docs/version_1.1/environment), for
 [1.15.0](https://github.com/ManuelBehrendt/Notebooks/tree/29670006d3ddec50e2e82c098aa6972e35b4b442/Mera-Docs/version_1.1/environment), for
 [1.14.0](https://github.com/ManuelBehrendt/Notebooks/tree/9e2d0dd3bcf998c1e9da472f934440498c2ce0a6/Mera-Docs/version_1.1/environment) and for
 [1.13.0](https://github.com/ManuelBehrendt/Notebooks/tree/63929f8350667b4c5bceadf7d86e56e70d400b16/Mera-Docs/version_1.1/environment).
